@@ -1,0 +1,30 @@
+# Secrets: never commit real .env files, only the examples
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# Database backups
+*.dump
+*_backup.sql
+mongo_backup/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
